@@ -23,6 +23,16 @@ Telegram-бот для розыгрышей призов с платными н�
 - Редактирование сообщений бота (приветствие, правила, контакты, объявление, сообщения о победе и проигрыше, запрос адреса), к каждому можно добавить фото. Любое можно вернуть к стандартному.
 - Рассылка пользователям с включёнными уведомлениями и сообщение одному пользователю по ID.
 
+## Скриншоты
+
+| Главное меню | Выбор номерка | Оплата и выигрыш |
+|---|---|---|
+| <img src="docs/screenshots/menu.png" width="260"> | <img src="docs/screenshots/tickets.png" width="260"> | <img src="docs/screenshots/win.png" width="260"> |
+| Новый розыгрыш (админ) | Итоги для админов | Адрес доставки |
+| <img src="docs/screenshots/create.png" width="260"> | <img src="docs/screenshots/results.png" width="260"> | <img src="docs/screenshots/address.png" width="260"> |
+| Админ-панель |
+| <img src="docs/screenshots/admin.png" width="260"> |
+
 ## Запуск
 
 ### Docker

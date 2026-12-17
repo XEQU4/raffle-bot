@@ -23,6 +23,16 @@ Built with aiogram 3, SQLite (aiosqlite) and Telegram Payments.
 - Edit the bot's messages (greeting, rules, contacts, announcement, win and lose messages, address request), each with an optional photo. Any of them can be reset to the default.
 - A broadcast to users who have notifications on, and a message to a single user by ID.
 
+## Screenshots
+
+| Main menu | Picking a ticket | Payment and win |
+|---|---|---|
+| <img src="docs/screenshots/menu.png" width="260"> | <img src="docs/screenshots/tickets.png" width="260"> | <img src="docs/screenshots/win.png" width="260"> |
+| New raffle (admin) | Results for admins | Delivery address |
+| <img src="docs/screenshots/create.png" width="260"> | <img src="docs/screenshots/results.png" width="260"> | <img src="docs/screenshots/address.png" width="260"> |
+| Admin panel |
+| <img src="docs/screenshots/admin.png" width="260"> |
+
 ## Running
 
 ### Docker
